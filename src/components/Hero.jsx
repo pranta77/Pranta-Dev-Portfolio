@@ -73,7 +73,7 @@ const Hero = () => {
           {/* CTA Buttons */}
           <div className="mt-9 flex flex-wrap gap-4">
             <motion.a
-              href="/Resume.pdf"
+              href="/Pranta-Resume.pdf"
               download
               whileHover={{ scale: 1.05, y: -3 }}
               whileTap={{ scale: 0.96 }}
