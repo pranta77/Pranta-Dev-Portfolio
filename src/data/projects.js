@@ -1,8 +1,39 @@
+
 const projects = [
+  {
+    id: "wedora",
+    name: "Wedora",
+    image: "/images/projects/wedora.png",
+    description:
+      "A full-stack wedding planning platform where customers can explore wedding services, book vendors, and manage bookings, while vendors manage services, booking requests, and subscriptions.",
+    technologies: [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "Stripe",
+    ],
+    liveLink: "https://wedora-client.vercel.app/",
+    clientRepo: "https://github.com/pranta77/Wedora-Website-Client",
+    serverRepo: "https://github.com/pranta77/Wedora-Website-Server",
+    challenges: [
+      "Implementing role-based authentication for customers, vendors, and admins.",
+      "Building booking workflows and vendor service management.",
+      "Integrating Stripe subscription payments and webhook handling.",
+    ],
+    improvements: [
+      "Add real-time booking notifications.",
+      "Improve service discovery with advanced search and filters.",
+      "Introduce customer reviews and vendor ratings.",
+    ],
+  },
   {
     id: "paper-haven",
     name: "Paper Haven",
-    image: "/images/projects/paper-haven.png",
+    image: "/images/projects/Paper-Haven.png",
     description:
       "An online library application where users can add books, explore collections, borrow books, and manage their reading activities.",
     technologies: ["Next.js", "React", "Tailwind CSS", "Express.js", "MongoDB"],
