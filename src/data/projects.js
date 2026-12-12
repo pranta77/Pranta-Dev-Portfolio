@@ -54,7 +54,7 @@ const projects = [
   {
     id: "bazar-dor",
     name: "Bazar Dor",
-    image: "/images/projects/bazar-dor.png",
+    image: "/images/projects/BazarDor.png",
     description:
       "A grocery price tracking platform that helps users explore product categories and stay informed about market prices.",
     technologies: [
@@ -81,7 +81,7 @@ const projects = [
   {
     id: "fit-log",
     name: "Fit-Log",
-    image: "/images/projects/fit-log.png",
+    image: "/images/projects/FitLog.png",
     description:
       "A fitness tracking application that helps users organize workout plans and manage their fitness activities.",
     technologies: ["Next.js", "React", "Tailwind CSS", "DaisyUI", "JavaScript"],
